@@ -12,7 +12,3 @@ EleutherAI is a non-profit AI research institute focused on open, transparent re
 - Website: https://www.eleuther.ai
 - Community: join us [on Discord](discord.gg/eleutherai)
 - Support our work: https://github.com/sponsors/EleutherAI
-
-## Contributing
-
-See each repository's `CONTRIBUTING.md` for how to get started. Security issues should be reported privately as described in our `SECURITY.md`.
